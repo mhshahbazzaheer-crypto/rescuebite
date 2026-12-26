@@ -1,0 +1,10 @@
+{
+  "name": "RescueBite",
+  "short_name": "RescueBite",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f7f7f1",
+  "theme_color": "#176b52",
+  "description": "Discounted surplus food in Rawalpindi and Islamabad.",
+  "icons": []
+}
